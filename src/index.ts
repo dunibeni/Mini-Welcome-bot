@@ -24,7 +24,7 @@ const app = new App({
     if (
         message.subtype === "message_deleted"
     ) {
-        await say(`⚠ Warning: Someone deleted a message, There might be a traitor among us. 🤔 ⚠`);
+        await say(`⚠ Warning: Someone deleted a message, There might be a traitor among us 🤔 ⚠`);
     }
     });
     app.message(async ({ message, say }) => {
